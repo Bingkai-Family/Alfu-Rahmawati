@@ -382,7 +382,7 @@ if ("serviceWorker" in navigator) {
 
 (function () {
   // Kalau suatu hari ganti project Firebase, ganti URL ini
-  var DB_BASE = "https://family-lifa-pesek-default-rtdb.asia-southeast1.firebasedatabase.app";
+  var DB_BASE = "https://bingkai-family-alfu-default-rtdb.asia-southeast1.firebasedatabase.app";
 
   // Hanya jalan di halaman yang punya elemen familyNames (index.html)
   var el = document.getElementById("familyNames");
