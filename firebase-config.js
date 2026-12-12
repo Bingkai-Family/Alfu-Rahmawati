@@ -14,13 +14,13 @@
    ========================================================== */
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCjKb8Vx-Gm88DvanGvqgvtE3AZ33RPSKw",
-  authDomain: "family-lifa-pesek.firebaseapp.com",
-  databaseURL: "https://family-lifa-pesek-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "family-lifa-pesek",
-  storageBucket: "family-lifa-pesek.firebasestorage.app",
-  messagingSenderId: "631290658318",
-  appId: "1:631290658318:web:f41023b97fab76b3ff465f"
+  apiKey: "AIzaSyAItulM_Iy7y7iu7RFhUVQ-jAflEeJ4GiQ",
+  authDomain: "bingkai-family-alfu.firebaseapp.com",
+  databaseURL: "https://bingkai-family-alfu-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "bingkai-family-alfu",
+  storageBucket: "bingkai-family-alfu.firebasestorage.app",
+  messagingSenderId: "55615884157",
+  appId: "1:55615884157:web:177fd216900e05c39c1a14"
 };
 
 export { firebaseConfig };
